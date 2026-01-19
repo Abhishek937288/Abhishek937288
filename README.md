@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I’m Abhishek 👋
 
-<!--
-**Abhishek937288/Abhishek937288** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a MERN stack developer who enjoys building clean, practical web applications 💻
+I learn best by working on real projects and improving my code step by step.
 
-Here are some ideas to get you started:
+### 🛠️ What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* JavaScript (ES6+)
+* React
+* Node.js & Express
+* MongoDB
+* HTML, CSS, Tailwind CSS
+* Git & GitHub
+
+### 🎯 What I’m focused on
+
+* Building real-world projects
+* Improving frontend UI and backend logic
+* Strengthening JavaScript fundamentals
+
+### 📫 How to reach me
+
+* 🌐 Portfolio: [https://abhishek-tech.vercel.app](https://abhishek-tech.vercel.app)
+* 💼 LinkedIn: https://www.linkedin.com/in/abhishek-mankumbare-326bb020a
+* ✉️ Email: mankumbareabhi@gmail.com
+
+---
+
+Thanks for stopping by 🙂
