@@ -10,6 +10,7 @@ I learn best by working on real projects and improving my code step by step.
 * Node.js & Express
 * MongoDB
 * HTML, CSS, Tailwind CSS
+* NextJs
 * Git & GitHub
 
 ### 🎯 What I’m focused on
